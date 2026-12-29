@@ -1,0 +1,28 @@
+{
+  "name": "omnia-obscura",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test:ui": "playwright test",
+    "test": "node --test",
+    "firebase:check": "node --env-file-if-exists=.env.local tools/check-firebase.mjs"
+  },
+  "engines": {
+    "node": ">=22.9.0"
+  },
+  "dependencies": {
+    "@fontsource-variable/lora": "5.3.1",
+    "@fontsource-variable/manrope": "5.3.2",
+    "@fontsource/cinzel": "5.3.1",
+    "firebase": "13.5.1",
+    "lucide-preact": "1.96.0",
+    "preact": "11.3.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "vite": "8.4.6"
+  }
+}

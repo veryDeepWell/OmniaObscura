@@ -1,0 +1,28 @@
+# Local tools and secrets
+.work/
+dist/
+playwright-report/
+test-results/
+# Private inputs and publisher belong outside this repository.
+private/
+publisher/
+*.pem
+*.key
+*service-account*.json
+*serviceAccount*.json
+*firebase-adminsdk*.json
+.firebase/
+firebase-debug*.log
+.env
+.env.*
+!.env.example
+*.local
+node_modules/
+**/bin/
+**/obj/
+.vs/
+.idea/
+TestResults/
+*.user
+*.suo
+*.dump

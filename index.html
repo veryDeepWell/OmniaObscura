@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111210">
+    <meta name="description" content="Omnia Obscura — энциклопедия мифологии, фольклора и представлений о сверхъестественном. Разделы, статьи и источники.">
+    <link rel="icon" type="image/svg+xml" href="./src/assets/seal.svg">
+    <title>Каталог · Omnia Obscura</title>
+    <script>
+      try {
+        if (localStorage.getItem('omnia.theme') === '"light"') document.documentElement.dataset.theme = 'light'
+      } catch {}
+    </script>
+    <script type="module" src="./src/main.jsx"></script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <noscript>Для поиска и чтения статей из Firestore включите JavaScript.</noscript>
+  </body>
+</html>

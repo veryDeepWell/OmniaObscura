@@ -1,0 +1,16 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // All fields on these documents are public. No user accounts or web writes.
+    match /catalog/{pageId} {
+      allow get: if resource.data.published == true;
+    }
+    match /entries/{entryId} {
+      allow get: if resource.data.published == true;
+    }
+    match /reference/{dictionaryId} {
+      allow get: if resource.data.published == true;
+    }
+    // list, create, update, delete and all other paths remain denied.
+  }
+}
